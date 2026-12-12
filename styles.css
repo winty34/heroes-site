@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  color: #ecf0f1;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.mark-page {
+  background: linear-gradient(135deg, #2c3e50, #8e44ad);
+  background-attachment: fixed;
+}
+
+.jesse-page {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  background-attachment: fixed;
+}
+
+.dexter-page {
+  background: linear-gradient(135deg, #34495e, #2c3e50);
+  background-attachment: fixed;
+}
+
+header {
+  padding: 20px 0;
+  text-align: center;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.nav-menu a {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-menu a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.hero-info h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.hero-info p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.facts {
+  margin-top: 30px;
+}
+
+.facts h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #f1c40f;
+}
+
+.facts ul {
+  list-style-position: inside;
+  font-size: 1rem;
+}
+
+.facts li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 2.5rem;
+  }
+  
+  .nav-menu {
+    flex-direction: column;
+    align-items: center;
+  }
+}
